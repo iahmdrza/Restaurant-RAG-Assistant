@@ -1,0 +1,403 @@
+
+[
+  {
+    "id": 1,
+    "name": "Grilled Chicken",
+    "description": "مرغ گریل شده با برنج قهوه ای و سبزیجات تازه، غذایی سالم و سرشار از پروتئین مناسب برای ورزشکاران.",
+    "price": 320000,
+    "calories": 580,
+    "protein": 48,
+    "category": "Healthy",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Double Burger",
+    "description": "برگر دوبل با دو لایه گوشت، پنیر چدار، کاهو، گوجه و سس مخصوص.",
+    "price": 390000,
+    "calories": 950,
+    "protein": 42,
+    "category": "Fast Food",
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Caesar Salad",
+    "description": "سالاد سزار با مرغ گریل شده، کاهو، نان کروتان و سس سزار.",
+    "price": 270000,
+    "calories": 410,
+    "protein": 29,
+    "category": "Salad",
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Margherita Pizza",
+    "description": "پیتزای ایتالیایی با پنیر موزارلا، گوجه فرنگی تازه و ریحان.",
+    "price": 350000,
+    "calories": 720,
+    "protein": 25,
+    "category": "Pizza",
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "Pepperoni Pizza",
+    "description": "پیتزای پپرونی با پنیر فراوان، سوسیس پپرونی و سس گوجه مخصوص.",
+    "price": 420000,
+    "calories": 890,
+    "protein": 34,
+    "category": "Pizza",
+    "available": true
+  },
+  {
+    "id": 6,
+    "name": "Chicken Sandwich",
+    "description": "ساندویچ مرغ با نان سبوس دار، مرغ گریل شده، کاهو و گوجه.",
+    "price": 230000,
+    "calories": 450,
+    "protein": 32,
+    "category": "Sandwich",
+    "available": true
+  },
+  {
+    "id": 7,
+    "name": "Beef Steak",
+    "description": "استیک گوشت گوساله با سیب زمینی تنوری و سبزیجات بخارپز.",
+    "price": 550000,
+    "calories": 680,
+    "protein": 55,
+    "category": "Main Course",
+    "available": true
+  },
+  {
+    "id": 8,
+    "name": "Vegetable Salad",
+    "description": "سالاد سبزیجات تازه شامل خیار، گوجه، کاهو، هویج و آب لیمو.",
+    "price": 150000,
+    "calories": 180,
+    "protein": 6,
+    "category": "Salad",
+    "available": true
+  },
+  {
+    "id": 9,
+    "name": "Chicken Pasta",
+    "description": "پاستا با مرغ، قارچ، سس خامه ای و پنیر پارمزان.",
+    "price": 340000,
+    "calories": 760,
+    "protein": 38,
+    "category": "Pasta",
+    "available": true
+  },
+  {
+    "id": 10,
+    "name": "Vegetable Pasta",
+    "description": "پاستای سبزیجات با قارچ، فلفل دلمه ای، گوجه و روغن زیتون.",
+    "price": 290000,
+    "calories": 520,
+    "protein": 16,
+    "category": "Pasta",
+    "available": true
+  },
+  {
+    "id": 11,
+    "name": "Grilled Salmon",
+    "description": "ماهی سالمون گریل شده با لیمو، سبزیجات بخارپز و برنج.",
+    "price": 490000,
+    "calories": 620,
+    "protein": 46,
+    "category": "Seafood",
+    "available": true
+  },
+  {
+    "id": 12,
+    "name": "Fish Burger",
+    "description": "برگر ماهی با فیله ماهی سرخ شده، کاهو و سس تارتار.",
+    "price": 310000,
+    "calories": 590,
+    "protein": 28,
+    "category": "Fast Food",
+    "available": true
+  },
+  {
+    "id": 13,
+    "name": "Mushroom Soup",
+    "description": "سوپ قارچ گرم با شیر، خامه و قارچ تازه.",
+    "price": 140000,
+    "calories": 260,
+    "protein": 9,
+    "category": "Soup",
+    "available": true
+  },
+  {
+    "id": 14,
+    "name": "Tomato Soup",
+    "description": "سوپ گوجه فرنگی سبک با ریحان تازه و ادویه های معطر.",
+    "price": 120000,
+    "calories": 190,
+    "protein": 5,
+    "category": "Soup",
+    "available": true
+  },
+  {
+    "id": 15,
+    "name": "French Fries",
+    "description": "سیب زمینی سرخ شده ترد با نمک و ادویه مخصوص.",
+    "price": 110000,
+    "calories": 420,
+    "protein": 5,
+    "category": "Side Dish",
+    "available": true
+  },
+  {
+    "id": 16,
+    "name": "Grilled Vegetables",
+    "description": "ترکیبی از کدو، بادمجان، فلفل دلمه ای و قارچ گریل شده.",
+    "price": 170000,
+    "calories": 210,
+    "protein": 7,
+    "category": "Healthy",
+    "available": true
+  },
+  {
+    "id": 17,
+    "name": "Chicken Wrap",
+    "description": "رپ مرغ با نان ترتیلا، مرغ گریل شده، سبزیجات و سس ماست.",
+    "price": 250000,
+    "calories": 430,
+    "protein": 30,
+    "category": "Sandwich",
+    "available": true
+  },
+  {
+    "id": 18,
+    "name": "Beef Wrap",
+    "description": "رپ گوشت گوساله با سبزیجات تازه، نان ترتیلا و سس مخصوص.",
+    "price": 280000,
+    "calories": 510,
+    "protein": 34,
+    "category": "Sandwich",
+    "available": true
+  },
+  {
+    "id": 19,
+    "name": "Greek Salad",
+    "description": "سالاد یونانی با خیار، گوجه، زیتون، پنیر فتا و روغن زیتون.",
+    "price": 220000,
+    "calories": 330,
+    "protein": 12,
+    "category": "Salad",
+    "available": true
+  },
+  {
+    "id": 20,
+    "name": "Tuna Sandwich",
+    "description": "ساندویچ تن ماهی با نان سبوس دار، ذرت، کاهو و آب لیمو.",
+    "price": 240000,
+    "calories": 390,
+    "protein": 31,
+    "category": "Sandwich",
+    "available": true
+  },
+  {
+    "id": 21,
+    "name": "Cheeseburger",
+    "description": "برگر گوشت با پنیر چدار، خیارشور، کاهو و سس مخصوص.",
+    "price": 300000,
+    "calories": 760,
+    "protein": 36,
+    "category": "Fast Food",
+    "available": true
+  },
+  {
+    "id": 22,
+    "name": "Chicken Nuggets",
+    "description": "تکه های مرغ سوخاری کوچک با سس مخصوص و سیب زمینی.",
+    "price": 260000,
+    "calories": 640,
+    "protein": 27,
+    "category": "Fast Food",
+    "available": true
+  },
+  {
+    "id": 23,
+    "name": "Rice and Beans",
+    "description": "برنج با لوبیا قرمز، ادویه و سبزیجات، غذایی اقتصادی و سیرکننده.",
+    "price": 180000,
+    "calories": 480,
+    "protein": 15,
+    "category": "Main Course",
+    "available": true
+  },
+  {
+    "id": 24,
+    "name": "Chicken Kebab",
+    "description": "کباب مرغ زعفرانی با برنج، گوجه کبابی و لیموی تازه.",
+    "price": 330000,
+    "calories": 610,
+    "protein": 44,
+    "category": "Main Course",
+    "available": true
+  },
+  {
+    "id": 25,
+    "name": "Beef Kebab",
+    "description": "کباب گوشت گوساله با برنج ایرانی، گوجه کبابی و سماق.",
+    "price": 390000,
+    "calories": 700,
+    "protein": 47,
+    "category": "Main Course",
+    "available": true
+  },
+  {
+    "id": 26,
+    "name": "Omelette",
+    "description": "املت تخم مرغ با گوجه فرنگی تازه و ادویه، مناسب صبحانه.",
+    "price": 130000,
+    "calories": 290,
+    "protein": 16,
+    "category": "Breakfast",
+    "available": true
+  },
+  {
+    "id": 27,
+    "name": "Boiled Eggs",
+    "description": "دو عدد تخم مرغ آب پز، ساده و سرشار از پروتئین.",
+    "price": 90000,
+    "calories": 155,
+    "protein": 13,
+    "category": "Breakfast",
+    "available": true
+  },
+  {
+    "id": 28,
+    "name": "Pancakes",
+    "description": "پنکیک شیرین با عسل، موز و کمی کره.",
+    "price": 190000,
+    "calories": 510,
+    "protein": 11,
+    "category": "Breakfast",
+    "available": true
+  },
+  {
+    "id": 29,
+    "name": "Fruit Bowl",
+    "description": "کاسه میوه تازه شامل سیب، موز، پرتقال و توت فرنگی.",
+    "price": 160000,
+    "calories": 220,
+    "protein": 3,
+    "category": "Dessert",
+    "available": true
+  },
+  {
+    "id": 30,
+    "name": "Chocolate Cake",
+    "description": "کیک شکلاتی با خامه و شکلات تلخ، مناسب علاقه مندان به شیرینی.",
+    "price": 180000,
+    "calories": 560,
+    "protein": 6,
+    "category": "Dessert",
+    "available": true
+  },
+  {
+    "id": 31,
+    "name": "Vanilla Ice Cream",
+    "description": "بستنی وانیلی خامه ای با طعم شیرین و بافت نرم.",
+    "price": 100000,
+    "calories": 280,
+    "protein": 4,
+    "category": "Dessert",
+    "available": true
+  },
+  {
+    "id": 32,
+    "name": "Fresh Orange Juice",
+    "description": "آب پرتقال طبیعی تازه بدون افزودن شکر.",
+    "price": 80000,
+    "calories": 110,
+    "protein": 2,
+    "category": "Drink",
+    "available": true
+  },
+  {
+    "id": 33,
+    "name": "Banana Smoothie",
+    "description": "اسموتی موز با شیر و عسل، نوشیدنی مقوی و انرژی زا.",
+    "price": 140000,
+    "calories": 260,
+    "protein": 8,
+    "category": "Drink",
+    "available": true
+  },
+  {
+    "id": 34,
+    "name": "Black Coffee",
+    "description": "قهوه تلخ بدون شکر و شیر، مناسب علاقه مندان به قهوه.",
+    "price": 70000,
+    "calories": 5,
+    "protein": 0,
+    "category": "Drink",
+    "available": true
+  },
+  {
+    "id": 35,
+    "name": "Green Tea",
+    "description": "چای سبز گرم و بدون شکر با کالری بسیار پایین.",
+    "price": 50000,
+    "calories": 2,
+    "protein": 0,
+    "category": "Drink",
+    "available": true
+  },
+  {
+    "id": 36,
+    "name": "Greek Yogurt Bowl",
+    "description": "ماست یونانی با گردو، عسل و میوه تازه، سرشار از پروتئین.",
+    "price": 170000,
+    "calories": 310,
+    "protein": 19,
+    "category": "Healthy",
+    "available": true
+  },
+  {
+    "id": 37,
+    "name": "Lentil Soup",
+    "description": "سوپ عدس گرم با هویج و ادویه، اقتصادی و دارای فیبر و پروتئین گیاهی.",
+    "price": 100000,
+    "calories": 230,
+    "protein": 14,
+    "category": "Soup",
+    "available": true
+  },
+  {
+    "id": 38,
+    "name": "Falafel Sandwich",
+    "description": "ساندویچ فلافل با نخود، سبزیجات تازه و سس مخصوص.",
+    "price": 160000,
+    "calories": 490,
+    "protein": 17,
+    "category": "Sandwich",
+    "available": true
+  },
+  {
+    "id": 39,
+    "name": "Shrimp Pasta",
+    "description": "پاستا با میگو، سیر، روغن زیتون و سس مخصوص دریایی.",
+    "price": 410000,
+    "calories": 650,
+    "protein": 35,
+    "category": "Seafood",
+    "available": false
+  },
+  {
+    "id": 40,
+    "name": "Turkey Sandwich",
+    "description": "ساندویچ بوقلمون با نان سبوس دار، کاهو، گوجه و پنیر کم چرب.",
+    "price": 260000,
+    "calories": 380,
+    "protein": 33,
+    "category": "Sandwich",
+    "available": true
+  }
+]
