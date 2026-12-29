@@ -42,8 +42,9 @@ def load_embedding_model():
 
     if not MODEL_PATH.is_dir():
         raise FileNotFoundError(f"Model not found: {MODEL_PATH}")
-
+    # کتابخانه ایی از پایتون هستش برای تبدیل متن به بردارهای عددی 
     model = SentenceTransformer(
+        # ان مسیر را به رشته متنی تبدیل میکند str() تابع 
         str(MODEL_PATH),
         local_files_only=True
     )
@@ -52,11 +53,11 @@ def load_embedding_model():
 
     return model
 
-
+    #و بررسی اطلاعات ذخیره ChromaDB این تابع وظیفه اتصال به پایگاه داده 
 def initialize_chroma():
 
     print("\nConnecting to ChromaDB...", flush=True)
-
+                    # اتصال به پایگاه داده
     client = chromadb.PersistentClient(
         path=str(CHROMA_PATH)
     )
@@ -64,9 +65,9 @@ def initialize_chroma():
     collection = client.get_collection(
         name=COLLECTION_NAME
     )
-
+    # شمارش اسناد
     count = collection.count()
-
+    # بررسی تعداد اسناد
     if count != 40:
         raise ValueError(
             f"Unexpected document count: {count}. "
